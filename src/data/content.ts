@@ -22,12 +22,12 @@ export const company = {
 }
 
 export const navItems: NavItem[] = [
-  { label: 'Home', href: '#top' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Our Network', href: '#network' },
-  { label: 'Fleet', href: '#fleet' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Services', href: '/services' },
+  { label: 'Our Network', href: '/network' },
+  { label: 'Fleet', href: '/fleet' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 export const services: Service[] = [
@@ -43,12 +43,12 @@ export const services: Service[] = [
     icon: Boxes,
     points: ['Scheduled weekly departures', 'Cost-shared transport'],
   },
-  {
-    title: 'Warehousing',
-    description: 'Secure storage, inventory handling and dispatch from one team and one invoice.',
-    icon: Warehouse,
-    points: ['Racked, covered storage', 'Pick, pack and dispatch'],
-  },
+  // {
+  //   title: 'Warehousing',
+  //   description: 'Secure storage, inventory handling and dispatch from one team and one invoice.',
+  //   icon: Warehouse,
+  //   points: ['Racked, covered storage', 'Pick, pack and dispatch'],
+  // },
   {
     title: 'Express delivery',
     description: 'Time-critical consignments moved on priority vehicles with live trip updates.',

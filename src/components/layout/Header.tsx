@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
 import { Menu, X, Phone, Mail, Clock3, MessageCircle, LogOut } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
@@ -9,21 +10,17 @@ import { UserMenu } from '@/components/auth/UserMenu'
 import { company, navItems } from '@/data/content'
 import { useAuth } from '../context/AuthContext'
 import { useScrolled } from '@/hooks/useScrolled'
-import { useActiveSection } from '@/hooks/useActiveSection'
 import { useLockBodyScroll } from '@/hooks/useLockBodyScroll'
 import { useEscapeKey } from '@/hooks/useEscapeKey'
 import type { AuthView } from '@/types'
 
-const sectionIds = navItems.map((item) => item.href.slice(1))
-
 const navLink =
-  'relative whitespace-nowrap py-1.5 text-[0.95rem] font-semibold opacity-90 transition-opacity hover:opacity-100 aria-[current=true]:opacity-100 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-300 after:ease-brand hover:after:scale-x-100 aria-[current=true]:after:scale-x-100'
+  'relative whitespace-nowrap py-1.5 text-[0.95rem] font-semibold opacity-90 transition-opacity hover:opacity-100 aria-[current=page]:opacity-100 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-300 after:ease-brand hover:after:scale-x-100 aria-[current=page]:after:scale-x-100'
 
 export function Header() {
   const scrolled = useScrolled(12)
   const [open, setOpen] = useState(false)
   const { user, openAuth, signOut } = useAuth()
-  const active = useActiveSection(sectionIds)
   const solid = scrolled || open
   const { theme } = useTheme()
   const logoVariant = solid && theme === 'light' ? 'dark' : 'light'
@@ -52,15 +49,15 @@ export function Header() {
 
       <div className="h-header transition duration-300 ease-brand group-data-[solid=true]/header:bg-surface/85 group-data-[solid=true]/header:text-ink group-data-[solid=true]/header:shadow-[0_1px_0_var(--color-line),0_12px_30px_-18px_var(--c-shadow-strong)] group-data-[solid=true]/header:backdrop-blur-xl group-data-[solid=true]/header:backdrop-saturate-150">
         <Container className="flex h-full items-center justify-between gap-6">
-          <a href="#top" className="inline-flex shrink-0" aria-label="Shankh Logistics, back to top" onClick={close}>
+          <Link to="/" className="inline-flex shrink-0" aria-label="Shankh Logistics, home" onClick={close}>
             <Logo height={46} variant={logoVariant} />
-          </a>
+          </Link>
 
           <nav className="hidden nav:block" aria-label="Primary">
             <ul className="flex gap-[clamp(0.9rem,1.5vw,2rem)]">
               {navItems.map((item) => (
                 <li key={item.href}>
-                  <a href={item.href} className={navLink} aria-current={active === item.href.slice(1) ? 'true' : undefined}>{item.label}</a>
+                  <NavLink to={item.href} end className={navLink}>{item.label}</NavLink>
                 </li>
               ))}
             </ul>
@@ -83,7 +80,7 @@ export function Header() {
               </div>
             )}
 
-            <div className="hidden nav:block"><Button variant="gold" href="#booking">Book Shipment</Button></div>
+            <div className="hidden nav:block"><Button variant="gold" href="/book">Book Shipment</Button></div>
 
             <button
               className="grid size-11 place-items-center nav:hidden"
@@ -107,7 +104,7 @@ export function Header() {
           <ul>
             {navItems.map((item) => (
               <li key={item.href}>
-                <a href={item.href} onClick={close} className="block border-b border-line py-4 font-display text-xl font-semibold">{item.label}</a>
+                <NavLink to={item.href} end onClick={close} className="block border-b border-line py-4 font-display text-xl font-semibold aria-[current=page]:text-brand-ink">{item.label}</NavLink>
               </li>
             ))}
           </ul>
@@ -127,7 +124,7 @@ export function Header() {
           </div>
         )}
 
-        <Button variant="gold" href="#booking" size="lg" fullWidth onClick={close}>Book Shipment</Button>
+        <Button variant="gold" href="/book" size="lg" fullWidth onClick={close}>Book Shipment</Button>
         <a className="inline-flex items-center justify-center gap-2 font-semibold text-brand-ink" href={company.phoneHref}>
           <Phone size={18} aria-hidden="true" /> {company.phone}
         </a>

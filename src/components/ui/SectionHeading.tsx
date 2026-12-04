@@ -22,7 +22,6 @@ export function SectionHeading({ id, title, description, align = 'left', action,
   return (
     <header className={`flex gap-8 ${flush ? '' : 'mb-[clamp(2rem,4vw,3.25rem)]'} ${layout} ${className}`.trim()}>
       <div className="max-w-2xl">
-        <span aria-hidden="true" className="mb-5 flex items-center gap-2"><i className="size-2.5 rounded-full bg-gold" /><i className="h-0.5 w-14 bg-[repeating-linear-gradient(90deg,var(--color-gold)_0_7px,transparent_7px_12px)]" /></span>
         <h2 id={id}>{title}</h2>
         {description && (
           <p className="mt-4 text-muted group-data-[tone=dark]/section:text-white/70">{description}</p>

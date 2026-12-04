@@ -14,8 +14,8 @@ export function CtaBand() {
             <p className="mt-4 max-w-[34rem] text-lg text-white/70">Tell us the route and we will come back with a clear rate today.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">
-            <Button variant="gold" href="#booking" size="lg" icon={<ArrowRight size={18} />}>Book Your Shipment</Button>
-            <Button href="#contact" size="lg" variant="onDark">Contact Our Team</Button>
+            <Button variant="gold" href="/book" size="lg"  icon={<ArrowRight size={18} />}>Book Your Shipment</Button>
+            <Button href="/contact" size="lg" variant="onDark">Contact Our Team</Button>
           </div>
         </Reveal>
       </Container>

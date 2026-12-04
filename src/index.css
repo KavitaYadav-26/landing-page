@@ -38,7 +38,7 @@
 
   --container-site: 82rem;
   --spacing-gutter: clamp(1.25rem, 4vw, 3rem);
-  --spacing-section: clamp(5rem, 10vw, 8.5rem);
+  --spacing-section: clamp(2.5rem, 5vw, 3.5rem);
   --spacing-header: 76px;
   --spacing-topbar: 40px;
   --breakpoint-nav: 1261px;

@@ -20,7 +20,7 @@ function lane(x: number, y: number) {
   return `M${hx} ${hy} Q${mx - dy * k} ${my + dx * k} ${x} ${y}`
 }
 
-function LaneMap({ active, onPick }: { active: string; onPick: (n: string) => void }) {
+export function LaneMap({ active, onPick }: { active: string; onPick: (n: string) => void }) {
   const [ref, inView] = useInView<HTMLDivElement>(0.2)
   return (
     <div ref={ref} data-in={inView} className="group/map relative">
@@ -66,7 +66,7 @@ export function Network() {
   const km = straightKm(hub, city)
 
   return (
-    <Section id="network" tone="dark" labelledBy="network-title" className="relative isolate overflow-hidden bg-linear-to-b from-night to-[#0a1213]">
+    <Section id="network" tone="dark" labelledBy="network-title" className="relative isolate overflow-hidden bg-linear-to-b from-gold to-[#0a1213]">
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 right-[-10%] -z-10 size-[42rem] rounded-full bg-brand/15 blur-[120px]" />
       <div className="grid items-center gap-[clamp(2rem,6vw,5rem)] lg:grid-cols-[1fr_1.1fr]">
         <Reveal>
@@ -99,7 +99,9 @@ export function Network() {
             </div>
           </div>
 
-          <div className="mt-8"><Button href="#booking" icon={<ArrowRight size={18} />}>Check your route</Button></div>
+          <div className="mt-8"><Button href="/book" icon={<ArrowRight size={18} />}>
+            Move Your Cargo Forward
+          </Button></div>
         </Reveal>
         <LaneMap active={active} onPick={setActive} />
       </div>

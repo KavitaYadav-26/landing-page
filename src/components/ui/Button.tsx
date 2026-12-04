@@ -1,4 +1,5 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 
 type Variant = 'gold' | 'primary' | 'secondary' | 'outline' | 'onDark' | 'light'
 type Size = 'md' | 'lg'
@@ -49,11 +50,12 @@ export function Button(props: ButtonProps) {
   )
 
   if ('href' in rest && rest.href) {
-    return (
-      <a className={classes} {...(rest as AnchorHTMLAttributes<HTMLAnchorElement>)}>
-        {content}
-      </a>
-    )
+    const { href, ...anchorProps } = rest as AnchorHTMLAttributes<HTMLAnchorElement> & { href: string }
+    // "/" se shuru hone wale path is site ke pages hain: router se jao, page reload nahi hoga
+    if (href.startsWith('/')) {
+      return <Link className={classes} to={href} {...anchorProps}>{content}</Link>
+    }
+    return <a className={classes} href={href} {...anchorProps}>{content}</a>
   }
   return (
     <button className={classes} type="button" {...(rest as ButtonHTMLAttributes<HTMLButtonElement>)}>

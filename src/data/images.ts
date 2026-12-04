@@ -1,29 +1,37 @@
-/**
- * Real-world photography (Unsplash & Pexels, both free for commercial use).
- * For production, download these into /public/images and point the paths here —
- * or swap in the client's own fleet and warehouse photos.
- */
 const unsplash = (id: string, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`
-const pexels = (id: number, w = 1600) =>
-  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`
 
 export const images = {
-  hero: unsplash('1682033239487-30f076c82232', 1920),
-  fleet: unsplash('1682033240184-262fdb8234cb', 1400),
-  warehouse: pexels(4483862, 1400),
-  warehouseWide: pexels(4483610, 1920),
-  warehouseAisle: pexels(8377802, 1400),
+    hero: '/images/hero.png',
+  fleet: '/images/hero.png',
+  aboutTruck: '/images/v1.avif',
+  // Purane naam abhi truck photos par point kar rahe hain, taaki baaki pages na toote
+  warehouse: unsplash('1682033240184-262fdb8234cb', 1400),
+  warehouseWide: unsplash('1682033239487-30f076c82232', 1920),
+  warehouseAisle: unsplash('1682033239487-30f076c82232', 1400),
 }
 
-/**
- * Hero background. By default a slider cycles through `heroSlides`.
- * To use video instead, put an MP4 in /public (e.g. /hero.mp4, under about 6 MB, no sound needed) and set heroVideo to '/hero.mp4'.
- */
 export const heroVideo = ''
 export const heroSlides = [
   { src: images.hero, alt: 'Truck on an Indian highway', title: 'Road transportation' },
-  { src: images.fleet, alt: 'Flatbed truck carrying heavy cargo', title: 'Full truck load' },
-  { src: images.warehouse, alt: 'Workers handling boxes on warehouse shelves', title: 'Warehousing' },
-  { src: images.warehouseWide, alt: 'Wide view of a distribution warehouse', title: 'Freight and distribution' },
 ]
+
+
+/** Photos live in public/images/vehicles/. To swap one, replace the file (same name). */
+export const vehicleImages: Record<string, string> = {
+  'Mini truck': '/images/mini.avif',
+  '14–17 ft truck': '/images/14ft.avif',
+  '19–24 ft truck': '/images/19ft.jpg',
+  '32 ft multi-axle': '/images/v1.avif',
+  'Flatbed / trailer': '/images/flated.jpg',
+}
+
+
+/** Photos live in public/images/services/. Key = service title in data/content.ts. */
+export const serviceImages: Record<string, string> = {
+  'Full truck load': '/images/services/full-truck-load.avif',
+  'Part load': '/images/services/part-load.avif',
+  'Express delivery': '/images/services/heavy-cargo.webp',
+  'Heavy & ODC cargo': '/images/services/express.avif',
+  'Last-mile delivery': '/images/services/last-mile.avif',
+}

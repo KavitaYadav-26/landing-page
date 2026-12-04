@@ -1,6 +1,6 @@
 import {
   BadgeCheck, Boxes, Clock3, Container, MapPinned, PackageCheck, Route, ShieldCheck,
-  Timer, Truck, Warehouse, ClipboardList, Headset, LocateFixed,
+  Timer, Truck,  ClipboardList, Headset, LocateFixed,
 } from 'lucide-react'
 import type { Faq, Feature, NavItem, ProcessStep, Service, Vehicle } from '@/types'
 

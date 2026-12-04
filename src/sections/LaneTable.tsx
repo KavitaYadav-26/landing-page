@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight, MapPin } from 'lucide-react'
+import { ArrowRight, MapPin, Asterisk } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
 import { Reveal } from '@/components/ui/Reveal'
@@ -17,7 +17,9 @@ export function LaneTable() {
       <Container>
         <Reveal className="mb-8 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
-            <p className="inline-flex rounded-full border border-line bg-surface px-3.5 py-1.5 text-sm font-semibold text-brand-ink">Lanes</p>
+           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
+                            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> Lanes 
+                        </p>
             <h2 id="lanes-title" className="mt-4">Lanes out of Lucknow</h2>
             <p className="mt-4 text-[1.05rem] leading-relaxed text-muted">Pick a region to see where we run. Every quote is confirmed by a person before anything moves.</p>
           </div>

@@ -81,7 +81,7 @@ const taglines = [company.tagline, 'GPS-tracked on every trip', 'Verified driver
 /** Slow tagline marquee. Decorative, so hidden from screen readers. */
 export function TaglineMarquee() {
   return (
-    <div aria-hidden="true" className="overflow-hidden bg-night py-5 [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]">
+    <div aria-hidden="true" className="overflow-hidden bg-night py-5">
       <div className="flex w-max gap-12 whitespace-nowrap font-display text-[clamp(1.15rem,2.2vw,1.6rem)] font-semibold text-white/85 motion-safe:animate-[marquee_45s_linear_infinite]">
         {[0, 1].flatMap((n) => taglines.map((t) => (
           <span key={`${n}${t}`} className="inline-flex items-center gap-12">{t}<Truck size={18} className="text-brand-300" /></span>

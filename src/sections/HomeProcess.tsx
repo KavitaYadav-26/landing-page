@@ -1,7 +1,6 @@
-import { ClipboardList, PackageCheck, Truck } from 'lucide-react'
+import { Asterisk, ClipboardList, PackageCheck, Truck } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { Reveal } from '@/components/ui/Reveal'
-import { Asterisk } from 'lucide-react'
 
 const steps = [
   { icon: ClipboardList, title: 'Receive your load', text: 'Share the route and cargo. We confirm the rate and a verified driver collects it from your pickup point.' },
@@ -17,9 +16,9 @@ export function HomeProcess() {
       <section id="process" aria-labelledby="process-title" className="bg-night py-10 text-white/75 md:py-14 [&_h2]:text-white [&_h3]:text-white">
         <Container>
           <Reveal className="text-left">
-           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
-                            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" />Working process
-                        </p>
+            <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-300">
+              <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" />Working process
+            </p>
             <h2 id="process-title" className="mt-4">We deliver through a smooth logistics process</h2>
           </Reveal>
 
@@ -39,7 +38,7 @@ export function HomeProcess() {
         </Container>
       </section>
 
-      <div aria-hidden="true" className="overflow-hidden border-t border-white/10 bg-night-2 py-4 [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]">
+      <div aria-hidden="true" className="overflow-hidden border-t border-white/10 bg-night-2 py-4">
         <div className="flex w-max gap-10 whitespace-nowrap font-display text-[clamp(1.5rem,3vw,2.4rem)] font-bold tracking-tight text-transparent uppercase [-webkit-text-stroke:1px_rgb(255_255_255/0.4)] motion-safe:animate-[marquee_40s_linear_infinite]">
           {[0, 1, 2].flatMap((n) => keywords.map((k) => (
             <span key={`${n}${k}`} className="inline-flex items-center gap-10">{k}<span className="size-2.5 rounded-full bg-brand" /></span>

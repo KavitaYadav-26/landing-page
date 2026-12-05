@@ -123,3 +123,11 @@ export const faqs: Faq[] = [
     answer: 'Yes. Loading, unloading and basic packing support can be added to any booking on request.',
   },
 ]
+
+/** About text lives here once. Home shows only the first sentence; /about shows all of it. */
+export const aboutText = [
+  'Shankh Logistics is a heavy logistics and transportation company specializing in the movement of construction and infrastructure materials such as steel, cement, sand, aggregates, and mining resources.',
+  "With a skilled team and a growing fleet, we provide reliable and timely transportation services to meet our customers' needs. We believe in building strong relationships through trust, teamwork, and commitment.",
+  "As India's infrastructure sector continues to grow, we aim to grow with it by improving our services, expanding our network, and delivering dependable transportation solutions.",
+  'At Shankh Logistics, we believe in moving forward together and growing as partners.',
+]

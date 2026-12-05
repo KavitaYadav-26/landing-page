@@ -50,7 +50,7 @@ export function Header() {
       <div className="h-header transition duration-300 ease-brand group-data-[solid=true]/header:bg-surface/85 group-data-[solid=true]/header:text-ink group-data-[solid=true]/header:shadow-[0_1px_0_var(--color-line),0_12px_30px_-18px_var(--c-shadow-strong)] group-data-[solid=true]/header:backdrop-blur-xl group-data-[solid=true]/header:backdrop-saturate-150">
         <Container className="flex h-full items-center justify-between gap-6">
           <Link to="/" className="inline-flex shrink-0" aria-label="Shankh Logistics, home" onClick={close}>
-            <Logo height={46} variant={logoVariant} />
+            <Logo height={58} variant={logoVariant} />
           </Link>
 
           <nav className="hidden nav:block" aria-label="Primary">
@@ -80,7 +80,7 @@ export function Header() {
               </div>
             )}
 
-            <div className="hidden nav:block"><Button variant="gold" href="/book">Book Shipment</Button></div>
+            <div className="hidden nav:block"><Button variant="gold" href="/book">Book Your Requirements</Button></div>
 
             <button
               className="grid size-11 place-items-center nav:hidden"

@@ -2,7 +2,7 @@ const unsplash = (id: string, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`
 
 export const images = {
-    hero: '/images/hero.png',
+    hero: '/images/hero4.png',
   fleet: '/images/hero.png',
   aboutTruck: '/images/v1.avif',
   // Purane naam abhi truck photos par point kar rahe hain, taaki baaki pages na toote

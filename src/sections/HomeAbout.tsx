@@ -3,7 +3,7 @@ import { ArrowRight, Truck } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Reveal } from '@/components/ui/Reveal'
 import { Section } from '@/components/ui/Section'
-import { company } from '@/data/content'
+import { aboutText, company } from '@/data/content'
 import { images } from '@/data/images'
 import { useInView } from '@/hooks/useInView'
 import { Asterisk } from 'lucide-react'
@@ -30,7 +30,7 @@ export function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 }
 
 const counters = [
-  { to: 25, suffix: ' t', title: 'Heaviest load we move', text: 'From a mini truck to a 25 tonne trailer, matched to your cargo.' },
+  { to: 22, suffix: ' t', title: 'Heaviest load we move', text: 'From a mini truck to a 25 tonne trailer, matched to your cargo.' },
   { to: 5, suffix: '', title: 'Vehicle classes', text: 'Mini trucks to multi-axle and flatbed trailers, one team plans it.' },
 ]
 
@@ -42,14 +42,12 @@ export function HomeAbout() {
          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
                             <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> About us
                         </p>
-          <h2 id="home-about-title" className="mt-5 max-w-[16ch]">Moving your cargo, one shipment at a time</h2>
+          <h2 id="home-about-title" className="mt-5 max-w-[16ch]">Moving your cargo, one request at a time</h2>
         </div>
         <div>
-          <p className="max-w-[52ch] text-lg text-muted">
-            Shankh Logistics moves freight by road for businesses across North, Central and West India. Whether it is a single consignment or regular bulk loads, we plan the vehicle, the route and the trip, and keep you informed until delivery.
-          </p>
+          <p className="max-w-[52ch] text-lg text-muted">{aboutText[0]}</p>
           <div className="mt-7">
-            <Button variant="gold" size="lg" href="/about" icon={<ArrowRight size={18} />}>Know more</Button>
+            <Button variant="gold" size="lg" href="/about" icon={<ArrowRight size={18} />}>Read more</Button>
           </div>
         </div>
       </Reveal>
@@ -76,7 +74,7 @@ export function HomeAbout() {
   )
 }
 
-const taglines = [company.tagline, 'GPS-tracked on every trip', 'Verified drivers', 'Clear pricing, no hidden charges', 'North, Central and West India']
+const taglines = [company.tagline, 'GPS-tracked on every trip', 'Verified drivers', 'Clear pricing, no hidden charges', 'PAN India']
 
 /** Slow tagline marquee. Decorative, so hidden from screen readers. */
 export function TaglineMarquee() {

@@ -58,8 +58,8 @@ export function Services({
               Road freight services we provide to our customers
             </h2>
 
-            <p className="mt-4 max-w-[48ch] text-[1.05rem] leading-relaxed text-charcoal">
-              We provide a range of road freight services to meet the needs of our customers. From full truckload to part load, we have the expertise and resources to get your cargo where it needs to go.
+            <p className="mt-4 max-w-[60ch] text-[1.05rem] leading-relaxed text-charcoal">
+              We offer flexible road freight services to meet diverse transportation requirements. From Full Truckload (FTL) to Part Truckload (PTL), our reliable transport network ensures efficient cargo movement, timely deliveries, and dependable service across every route.
             </p>
              {showAllLink && (
               <div className="mt-10">

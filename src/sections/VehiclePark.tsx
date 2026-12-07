@@ -10,10 +10,10 @@ import { Asterisk } from 'lucide-react'
 export function VehiclePark() {
   return (
     <Section id="vehicles" labelledBy="vehicles-title">
-      <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
-                            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> Vehicle park
+      <p className="inline-flex w-fit mb-5 items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
+                            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> Fleet Capabilities
                         </p>
-      <SectionHeading id="vehicles-title" title="Vehicle park" align="left" description="A truck for every load, from city deliveries to 25 tonne trailers." />
+      <SectionHeading id="vehicles-title" title="Fleet Capabilities" align="left" description="An extensive range of transport vehicles, equipped to meet diverse cargo requirements and varying load capacities." />
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
         {vehicles.map((v, i) => (
           <Reveal as="li" key={v.name} delay={i * 70} className={i < 3 ? 'lg:col-span-2' : 'lg:col-span-3'}>

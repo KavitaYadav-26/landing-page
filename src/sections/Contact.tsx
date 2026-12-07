@@ -39,8 +39,8 @@ export function Contact() {
             </p>
           </div>
           <div className="flex flex-col gap-2 sm:items-end">
-            <p className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-semibold ${open ? 'border-emerald-300 bg-emerald-50 text-emerald-700' : 'border-line bg-surface text-muted'}`}>
-              <span className="relative flex size-2.5"><span className={`absolute inline-flex size-full rounded-full ${open ? 'bg-emerald-500 motion-safe:animate-ping' : 'bg-muted/50'}`} /><span className={`relative inline-flex size-2.5 rounded-full ${open ? 'bg-emerald-500' : 'bg-muted/60'}`} /></span>
+            <p className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-semibold ${open ? 'border-brand bg-brand-50 text-brand-ink' : 'border-line bg-surface text-muted'}`}>
+              <span className="relative flex size-2.5"><span className={`absolute inline-flex size-full rounded-full ${open ? 'bg-brand motion-safe:animate-ping' : 'bg-muted/50'}`} /><span className={`relative inline-flex size-2.5 rounded-full ${open ? 'bg-brand' : 'bg-muted/60'}`} /></span>
               {open ? 'Our team is online now' : 'Office closed, we reply when we open'}
             </p>
             <p className="flex items-center gap-2 text-sm text-muted"><Clock3 size={16} className="text-brand-ink" aria-hidden="true" />{company.hours}</p>
@@ -52,7 +52,7 @@ export function Contact() {
           {channels.map(({ icon: Icon, label, value, href, external }, i) => (
             <Reveal as="li" key={label} delay={i * 70}>
               <a href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="group flex h-full items-center gap-4 rounded-2xl border border-line bg-surface p-4 shadow-sm transition duration-300 ease-brand hover:-translate-y-1 hover:border-brand/60 hover:shadow-md">
-                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-brand text-white transition-colors duration-300 group-hover:bg-night"><Icon size={22} strokeWidth={1.75} aria-hidden="true" /></span>
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-brand text-white transition-colors duration-300 group-hover:bg-gold"><Icon size={22} strokeWidth={1.75} aria-hidden="true" /></span>
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-[0.8rem] text-muted">{label}</span>
                   <span className="font-display text-[0.98rem] leading-snug font-semibold text-ink [overflow-wrap:anywhere]">{value}</span>

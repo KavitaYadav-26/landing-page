@@ -7,7 +7,7 @@ import { infrastructure } from '@/data/home'
 import { images } from '@/data/images'
 
 /** Upper end of each capacity, in tonnes, to size the load bar. Matches `vehicles` in content.ts. */
-const maxTonnes: Record<string, number> = { 'Mini truck': 1, '14–17 ft truck': 5, '19–24 ft truck': 10, '32 ft multi-axle': 18, 'Flatbed / trailer': 25 }
+const maxTonnes: Record<string, number> = { 'Mini truck': 1, '14–17 ft truck': 5, '18–22 ft truck': 10, '32 ft multi-axle': 18, 'Flatbed / trailer': 25 }
 const SCALE = 25
 
 export function Fleet() {

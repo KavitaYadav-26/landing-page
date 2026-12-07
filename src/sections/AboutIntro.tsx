@@ -46,7 +46,7 @@ export function AboutIntro() {
                                 <img src={images.hero} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 -z-20 size-full object-cover" />
                                 <span aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-t from-night/90 via-night/50 to-night/30" />
                                 <span aria-hidden="true" className="absolute top-0 right-0 size-9 rounded-bl-3xl bg-surface" />
-                                <p className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none font-bold"><Counter to={25} suffix=" t" /></p>
+                                <p className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none font-bold"><Counter to={22} suffix=" t" /></p>
                                 <p className="text-lg leading-snug font-medium">Heaviest load<br />we move</p>
                             </div>
                             <div className="relative isolate flex min-h-[12.5rem] flex-col justify-between overflow-hidden rounded-3xl bg-linear-to-br from-brand-900 via-night to-night p-6 text-white">

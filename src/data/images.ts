@@ -21,7 +21,7 @@ export const heroSlides = [
 export const vehicleImages: Record<string, string> = {
   'Mini truck': '/images/mini.avif',
   '14–17 ft truck': '/images/14ft.avif',
-  '19–24 ft truck': '/images/19ft.jpg',
+  '18–22 ft truck': '/images/19ft.jpg',
   '32 ft multi-axle': '/images/v1.avif',
   'Flatbed / trailer': '/images/flated.jpg',
 }
@@ -34,4 +34,17 @@ export const serviceImages: Record<string, string> = {
   'Express delivery': '/images/services/heavy-cargo.webp',
   'Heavy & ODC cargo': '/images/services/express.avif',
   'Last-mile delivery': '/images/services/last-mile.avif',
+}
+
+/**
+ * Popup gallery photos per vehicle. The first one is the main photo.
+ * To add more photos: put the files in public/images/vehicles/ and list them here, e.g.
+ * 'Mini truck': [vehicleImages['Mini truck'], '/images/vehicles/mini-2.avif', '/images/vehicles/mini-3.avif']
+ */
+export const vehicleGallery: Record<string, string[]> = {
+  'Mini truck': [vehicleImages['Mini truck']],
+  '14–17 ft truck': [vehicleImages['14–17 ft truck']],
+  '18–22 ft truck': [vehicleImages['18–22 ft truck']],
+  '32 ft multi-axle': [vehicleImages['32 ft multi-axle']],
+  'Flatbed / trailer': [vehicleImages['Flatbed / trailer']],
 }

@@ -72,7 +72,7 @@ export const services: Service[] = [
 export const vehicles: Vehicle[] = [
   { name: 'Mini truck', capacity: 'Up to 1 tonne', bestFor: 'City deliveries, small business loads' },
   { name: '14–17 ft truck', capacity: '3 to 5 tonnes', bestFor: 'Inter-city loads, FMCG, furniture' },
-  { name: '19–24 ft truck', capacity: '7 to 10 tonnes', bestFor: 'Bulk consignments, industrial goods' },
+  { name: '18–22 ft truck', capacity: '7 to 10 tonnes', bestFor: 'Bulk consignments, industrial goods' },
   { name: '32 ft multi-axle', capacity: '15 to 18 tonnes', bestFor: 'Long-haul, high-volume freight' },
   { name: 'Flatbed / trailer', capacity: '20+ tonnes', bestFor: 'Machinery, steel, ODC cargo' },
 ]

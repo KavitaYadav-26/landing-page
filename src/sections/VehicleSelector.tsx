@@ -7,7 +7,7 @@ import { vehicles } from '@/data/content'
 import { vehicleImages } from '@/data/images'
 
 /** Upper end of each capacity, in tonnes, to size the load bar. Matches `vehicles` in content.ts. */
-const maxTonnes: Record<string, number> = { 'Mini truck': 1, '14–17 ft truck': 5, '19–24 ft truck': 10, '32 ft multi-axle': 18, 'Flatbed / trailer': 25 }
+const maxTonnes: Record<string, number> = { 'Mini truck': 1, '14–17 ft truck': 5, '18–22 ft truck': 10, '32 ft multi-axle': 18, 'Flatbed / trailer': 25 }
 const SCALE = 25
 
 function VehicleCard({ name, capacity, bestFor, n }: { name: string; capacity: string; bestFor: string; n: number }) {

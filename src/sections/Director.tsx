@@ -5,12 +5,13 @@ import { Asterisk } from 'lucide-react'
 
 /* EDIT ME: client ke director ki asli details. Photo ke liye file public/images/ mein rakho. */
 const director = {
-  name: 'Director Name',
+  name: 'Sharvan Kumar Vishwakarma',
   role: 'Director, Shankh Logistics',
   photo: '', // jaise '/images/director.jpg'. Khali ho to initials dikhte hain.
-  message: [
-    'Placeholder: Write the director’s own message here. Do not use fabricated quotes attributed to anyone.',
-'Two or three short paragraphs are sufficient: explain why the company was founded and what promise it makes to its customers.',
+   message: [
+    'At Shankh Logistics, we believe moving freight is a promise, not just a trip. When a business hands us its cargo, it trusts us with its customers, its deadlines and its reputation. We treat that trust with the seriousness it deserves.',
+    'Our work rests on four values: reliability, precision, partnership and strength. We plan every route with care, keep you informed from pickup to delivery, and stay reachable when plans change, because a good logistics partner is one you never have to chase.',
+    'Whether you ship a single consignment or regular loads, our team is here to make your move simple and dependable. Thank you for trusting Shankh Logistics. We look forward to growing with you.',
   ],
 }
 

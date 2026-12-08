@@ -34,9 +34,12 @@ export function Contact() {
           <div className="max-w-2xl">
             {/* <p className="inline-flex rounded-full border border-line bg-surface px-3.5 py-1.5 text-sm font-semibold text-brand-ink">Contact us</p> */}
             <h2 id="contact-title" className="mt-4">Contact Shankh Logistics</h2>
+
             <p className="mt-4 text-[1.05rem] leading-relaxed text-muted">
-              Questions about a shipment or a contract? Reach us any way you like. To book a vehicle, use our <Link to="/book" className="font-semibold text-brand-ink underline underline-offset-4">booking page</Link>.
+              For shipment enquiries, transportation requirements, our team is ready to assist. Get in touch with us or
+              visit our <Link to="/book" className="font-semibold text-brand-ink underline underline-offset-4">booking page</Link> to submit your vehicle request.
             </p>
+
           </div>
           <div className="flex flex-col gap-2 sm:items-end">
             <p className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-semibold ${open ? 'border-brand bg-brand-50 text-brand-ink' : 'border-line bg-surface text-muted'}`}>

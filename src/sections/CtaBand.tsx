@@ -10,7 +10,7 @@ export function CtaBand() {
       <Container>
         <Reveal className="flex flex-col items-start justify-between gap-10 lg:flex-row lg:items-end">
           <div>
-            <h2 id="cta-title" className="max-w-[18ch] text-white">Let’s Move Your Business Forward.</h2>
+            <h2 id="cta-title" className="max-w-[18ch] text-white">Every Load Matters. Every Mile Has a Purpose.</h2>
             <p className="mt-4 max-w-[34rem] text-lg text-white/70">Tell us the route and we will come back with a clear rate today.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">

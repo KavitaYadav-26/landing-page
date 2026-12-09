@@ -18,9 +18,9 @@ const mapsQuery = encodeURIComponent(company.address)
 
 interface Channel { icon: LucideIcon; label: string; value: string; href: string; external?: boolean }
 const channels: Channel[] = [
-  { icon: Phone, label: 'Call us', value: company.phone, href: company.phoneHref },
-  { icon: MessageCircle, label: 'WhatsApp', value: 'Chat with our team', href: `https://wa.me/${company.whatsapp}`, external: true },
-  { icon: Mail, label: 'Email', value: company.email, href: `mailto:${company.email}` },
+ { icon: Phone, label: 'Call us', value: `${company.phone}\n${company.phone2}`, href: company.phoneHref },
+  { icon: Mail, label: 'Operation mail', value: company.operationalEmail, href: `mailto:${company.operationalEmail}` },
+  { icon: Mail, label: 'Official Email', value: company.email, href: `mailto:${company.email}` },
   { icon: MapPin, label: 'Visit our office', value: company.address, href: `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`, external: true },
 ]
 
@@ -58,7 +58,7 @@ export function Contact() {
                 <span className="grid size-12 shrink-0 place-items-center rounded-full bg-brand text-white transition-colors duration-300 group-hover:bg-gold"><Icon size={22} strokeWidth={1.75} aria-hidden="true" /></span>
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-[0.8rem] text-muted">{label}</span>
-                  <span className="font-display text-[0.98rem] leading-snug font-semibold text-ink [overflow-wrap:anywhere]">{value}</span>
+                  <span className="font-display text-[0.98rem] leading-snug font-semibold text-ink whitespace-pre-line [overflow-wrap:anywhere]">{value}</span>
                 </span>
                 <ArrowUpRight size={18} aria-hidden="true" className="shrink-0 text-muted transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand-ink" />
               </a>
@@ -93,7 +93,7 @@ export function Contact() {
               </a>
             </div>
           </div>
-        </Reveal>
+        </Reveal>   
       </Container>
     </section>
   )

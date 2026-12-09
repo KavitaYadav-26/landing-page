@@ -30,7 +30,7 @@ export function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 }
 
 const counters = [
-  { to: 22, suffix: ' t', title: 'Heaviest load we move', text: 'From a mini truck to a 25 tonne trailer, matched to your cargo.' },
+  { from: 18, to: 22, suffix: ' t', title: 'Heaviest load we move', text: 'From a mini truck to a 18-22 tonne trailer, matched to your cargo.' },
   { to: 5, suffix: '', title: 'Vehicle classes', text: 'Mini trucks to multi-axle and flatbed trailers, one team plans it.' },
 ]
 
@@ -39,9 +39,9 @@ export function HomeAbout() {
     <Section id="about" labelledBy="home-about-title">
       <Reveal className="grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
         <div>
-         <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
-                            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> About us
-                        </p>
+          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
+            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> About us
+          </p>
           <h2 id="home-about-title" className="mt-5 max-w-[16ch]">Moving your cargo, one request at a time</h2>
         </div>
         <div>
@@ -62,7 +62,9 @@ export function HomeAbout() {
           <ul className="grid gap-8 sm:grid-cols-2">
             {counters.map((c) => (
               <li key={c.title} className="border-l border-white/20 pl-6">
-                <p className="font-display text-[clamp(3rem,6vw,4.75rem)] leading-none font-bold tracking-tight text-white"><Counter to={c.to} suffix={c.suffix} /></p>
+                <p className="font-display text-[clamp(3rem,6vw,4.75rem)] leading-none font-bold tracking-tight text-white">
+                  {c.from !== undefined && <><Counter to={c.from} />–</>}<Counter to={c.to} suffix={c.suffix} />
+                </p>
                 <p className="mt-3 font-display text-lg font-semibold text-brand-300">{c.title}</p>
                 <p className="mt-1.5 text-[0.95rem] leading-snug text-white/70">{c.text}</p>
               </li>

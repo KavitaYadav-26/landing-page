@@ -10,10 +10,12 @@ import type { Faq, Feature, NavItem, ProcessStep, Service, Vehicle } from '@/typ
 export const company = {
   name: 'Shankh Logistics',
   tagline: 'Freight that arrives when you said it would.',
-  phone: '+91 98765 xxxxx',
-  phoneHref: 'tel:+919876xxxxx',
-  whatsapp: '91xxxxxxx', // country code + number, no "+" or spaces
+  phone: '+91 63909 02088',
+  phone2: '+91 63909 02089',
+  phoneHref: 'tel:+9199199 28109',
+  whatsapp: '916390902088', // country code + number, no "+" or spaces
   email: 'booking@shankhlogistics.in',
+  operationalEmail: 'operation@shankhlogistics.com',
   address: '1/8,Sector-1 Gomati Nagar Extension Lucknow -226022(UP).India',
   hours: 'Mon–Sat, 8:00 am – 8:00 pm',
   /** EDIT ME: paste real profile URLs; empty ones are hidden in the footer. */

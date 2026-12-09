@@ -1,4 +1,4 @@
-import { ArrowUpRight, Clock3, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
+import { ArrowUpRight, Clock3, Mail, MapPin,  Phone } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ContactForm } from '@/components/ContactForm'

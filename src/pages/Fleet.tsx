@@ -13,7 +13,7 @@ export function FleetPage() {
         crumb="Fleet"
         title="A truck for every load"
         description="From a mini truck to a 25 tonne trailer. We confirm the exact vehicle when we quote."
-        image={images.fleet}
+        image={images.hero}
       />
       <VehicleSelector />
       <FleetStandards />

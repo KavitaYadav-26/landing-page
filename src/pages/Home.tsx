@@ -10,6 +10,7 @@ import { HomeAbout, TaglineMarquee } from '@/sections/HomeAbout'
 import { VehiclePark } from '@/sections/VehiclePark'
 import { HomeProcess } from '@/sections/HomeProcess'
 import { HomeNetwork } from '@/sections/HomeNetwork'
+import { Testimonials } from '@/sections/Testimonials'
 
 export function HomePage() {
   usePageMeta(
@@ -29,6 +30,7 @@ export function HomePage() {
             
       <HomeNetwork />
       <Faq />
+      <Testimonials />
       <CtaBand />
     </>
   )

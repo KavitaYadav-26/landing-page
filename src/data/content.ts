@@ -10,11 +10,11 @@ import type { Faq, Feature, NavItem, ProcessStep, Service, Vehicle } from '@/typ
 export const company = {
   name: 'Shankh Logistics',
   tagline: 'Freight that arrives when you said it would.',
-  phone: '+91 63909 02088',
-  phone2: '+91 63909 02089',
-  phoneHref: 'tel:+9199199 28109',
+  phone: '+916390902088',
+  phone2: '+916390902089',
+  phoneHref: 'tel:+916390902088',
   whatsapp: '916390902088', // country code + number, no "+" or spaces
-  email: 'booking@shankhlogistics.in',
+  email: 'info@shankhlogistics.in',
   operationalEmail: 'operation@shankhlogistics.com',
   address: '1/8,Sector-1 Gomati Nagar Extension Lucknow -226022(UP).India',
   hours: 'Mon–Sat, 8:00 am – 8:00 pm',
@@ -126,10 +126,13 @@ export const faqs: Faq[] = [
   },
 ]
 
+const FOUNDED = '2022'
+
 /** About text lives here once. Home shows only the first sentence; /about shows all of it. */
 export const aboutText = [
-  'Shankh Logistics is a heavy logistics and transportation company specializing in the movement of construction and infrastructure materials such as steel, cement, sand, aggregates, and mining resources.',
-  "With a skilled team and a growing fleet, we provide reliable and timely transportation services to meet our customers' needs. We believe in building strong relationships through trust, teamwork, and commitment.",
-  "As India's infrastructure sector continues to grow, we aim to grow with it by improving our services, expanding our network, and delivering dependable transportation solutions.",
+  `Founded in ${FOUNDED} and based in Lucknow, Shankh Logistics is a heavy logistics and transportation company specializing in the movement of construction and infrastructure materials such as steel, cement, sand, aggregates, and mining resources.`,
+  "Today, we operate a fleet of 300+ vehicles, backed by a skilled team that plans and tracks every trip. This lets us provide reliable and timely transportation services that match our customers' needs, whatever the load or the distance.",
+  'We believe in building strong relationships through trust, teamwork, and commitment, which is why many of our customers return to us for every shipment.',
+  "As India's infrastructure sector continues to grow, we aim to grow with it by expanding our fleet and network and delivering dependable transportation solutions.",
   'At Shankh Logistics, we believe in moving forward together and growing as partners.',
 ]

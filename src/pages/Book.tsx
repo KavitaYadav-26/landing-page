@@ -11,7 +11,7 @@ export function BookPage() {
         crumb="Book shipment"
         title="Book a shipment"
         description="Tell us the route and the load. Our team calls back with a confirmed rate, not an auto-generated estimate."
-        image={images.warehouse}
+        image={images.hero}
       />
       <Booking />
     </>

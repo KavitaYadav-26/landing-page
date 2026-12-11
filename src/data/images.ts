@@ -3,7 +3,7 @@ const unsplash = (id: string, w = 1600) =>
 
 export const images = {
     hero: '/images/hero4.png',
-  fleet: '/images/hero.png',
+  fleet: '/images/mini.png',
   aboutTruck: '/images/v1.avif',
   // Purane naam abhi truck photos par point kar rahe hain, taaki baaki pages na toote
   warehouse: unsplash('1682033240184-262fdb8234cb', 1400),
@@ -19,10 +19,10 @@ export const heroSlides = [
 
 /** Photos live in public/images/vehicles/. To swap one, replace the file (same name). */
 export const vehicleImages: Record<string, string> = {
-  'Mini truck': '/images/mini.avif',
-  '14–17 ft truck': '/images/14ft.avif',
-  '18–22 ft truck': '/images/19ft.jpg',
-  '32 ft multi-axle': '/images/v1.avif',
+  'Mini truck': '/images/mini2.png',
+  '14–17 ft truck': '/images/14ft.png',
+  '18–22 ft truck': '/images/mini.png',
+  '32 ft multi-axle': '/images/multi.png',
   'Flatbed / trailer': '/images/flated.jpg',
 }
 

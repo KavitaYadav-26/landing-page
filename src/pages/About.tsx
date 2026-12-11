@@ -21,7 +21,7 @@ export function AboutPage() {
       <AboutIntro />
       
       <Director />
-      <Team />
+      {/* <Team /> */}
       <HomeProcess />
       <Testimonials />
       <CtaBand />

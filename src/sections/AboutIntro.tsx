@@ -80,6 +80,7 @@ export function AboutIntro() {
                                 </span>
                                 <span className="block font-display text-[1.6rem] leading-tight font-bold text-ink transition-colors group-hover:text-brand-ink" >{company.phone}</span>
                             </a>
+                            
                         </div>
                     </Reveal>
                 </div>

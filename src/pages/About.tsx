@@ -2,7 +2,7 @@ import { PageHero } from '@/components/ui/PageHero'
 import { AboutIntro } from '@/sections/AboutIntro'
 import { HomeProcess } from '@/sections/HomeProcess'
 import { Director } from '@/sections/Director'
-import { Team } from '@/sections/Team'
+
 import { Testimonials } from '@/sections/Testimonials'
 import { CtaBand } from '@/sections/CtaBand'
 import { images } from '@/data/images'

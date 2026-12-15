@@ -1,10 +1,16 @@
+
+
 const unsplash = (id: string, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`
 
 export const images = {
-    hero: '/images/hero4.png',
+    hero: '/images/hero image.png',
   fleet: '/images/mini.png',
+  whyShankh: '/images/why.png',
+  WhyUs: '/images/test/why2.png',
   aboutTruck: '/images/v1.avif',
+  aboutTruck2: '/images/hero11.png',
+  networkInterfaces: '/images/net.png',
   // Purane naam abhi truck photos par point kar rahe hain, taaki baaki pages na toote
   warehouse: unsplash('1682033240184-262fdb8234cb', 1400),
   warehouseWide: unsplash('1682033239487-30f076c82232', 1920),
@@ -19,11 +25,11 @@ export const heroSlides = [
 
 /** Photos live in public/images/vehicles/. To swap one, replace the file (same name). */
 export const vehicleImages: Record<string, string> = {
-  'Mini truck': '/images/mini2.png',
-  '14–17 ft truck': '/images/14ft.png',
-  '18–22 ft truck': '/images/mini.png',
-  '32 ft multi-axle': '/images/multi.png',
-  'Flatbed / trailer': '/images/flated.jpg',
+  'Mini truck': '/images/fleet3.png',
+  '14–17 ft truck': '/images/h4.png',
+  '18–22 ft truck': '/images/18ft.png',
+  '32 ft multi-axle': '/images/fleet2.png',
+  'Flatbed / trailer': '/images/m.png',
 }
 
 

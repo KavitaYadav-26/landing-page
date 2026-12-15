@@ -17,11 +17,11 @@ export function WhyUs() {
                         </p>
             <div className="relative mt-3">
               <img
-                src={images.fleet}
+                src={images.whyShankh}
                 alt="Flatbed truck carrying heavy cargo on the highway"
                 loading="lazy"
                 decoding="async"
-                className="aspect-[5/4] w-full rounded-3xl object-cover shadow-lg"
+                className="aspect-[6/4] w-full rounded-3xl object-cover shadow-lg"
               />
               <div className="absolute bottom-4 left-4 flex items-center gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-lg sm:bottom-5 sm:left-5">
                 <span className="grid size-10 place-items-center rounded-xl bg-brand text-white"><LocateFixed size={20} aria-hidden="true" /></span>

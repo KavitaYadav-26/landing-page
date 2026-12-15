@@ -69,7 +69,7 @@ function VehicleDetailView({ v }: { v: Vehicle }) {
             {/* Details */}
             <section className="py-section" aria-label={`${v.name} details`}>
                 <Container>
-                    <Link to="/fleet" className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-ink hover:underline"><ArrowLeft size={16} aria-hidden="true" /> Back to fleet</Link>
+                    <Link to="/ " className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-ink hover:underline"><ArrowLeft size={16} aria-hidden="true" /> Back to home</Link>
                     <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
                         <Reveal variant="left">
                             <p className="inline-flex rounded-full border border-line bg-mist px-3 py-1 text-xs font-semibold text-brand-ink">Vehicle</p>

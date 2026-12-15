@@ -65,6 +65,7 @@ const reviews: Review[] = [
     photo: '/images/reviews/pidilite.png',
     text: 'A dependable transportation partner makes business operations more efficient. We appreciate the focus on coordination, service quality and a professional approach to handling logistics requirements.',
   },
+  
   {
     name: 'Vishal Mega Mart Limited',
     role: 'Retail & Consumer Goods',
@@ -79,7 +80,7 @@ const reviews: Review[] = [
     role: 'Lighting & Steel Products',
     city: 'New Delhi, Delhi',
     rating: 5,
-    photo: '/images/reviews/surya.png',
+    photo: '/images/reviews/sorya.webp',
     text: 'We appreciate the professional handling of transportation requirements and the focus on maintaining service quality. Clear communication and proper coordination make the overall process more efficient.',
   },
   {

@@ -24,7 +24,7 @@ export function HomeNetwork() {
         </Reveal>
         <Reveal variant="right">
           <img
-            src="/images/network2.png"
+            src="/images/hero11.png"
             alt="Trucks on the road at night"
             loading="lazy"
             decoding="async"

@@ -8,9 +8,9 @@ const director = {
   role: 'Director, Shankh Logistics',
   photo: '/images/boss/director.jpeg', // khali ('') karoge to initials dikhte hain.
   message: [
-    'At Shankh Logistics, we believe moving freight is a promise, not just a trip. When a business hands us its cargo, it trusts us with its customers, its deadlines and its reputation. We treat that trust with the seriousness it deserves.',
-    'Our work rests on four values: reliability, precision, partnership and strength. We plan every route with care, keep you informed from pickup to delivery, and stay reachable when plans change, because a good logistics partner is one you never have to chase.',
-    'Whether you ship a single consignment or regular loads, our team is here to make your move simple and dependable. Thank you for trusting Shankh Logistics. We look forward to growing with you.',
+    'At Shankh Logistics, moving freight is not just a service for us — it is a responsibility we take seriously. When you trust us with your cargo, you trust us with your deadlines, your customers, and your reputation.',
+    'I founded Shankh Logistics in 2022 with a clear vision to bring a new level of reliability to the transport industry. Through disciplined planning and a focus on operational excellence, we have grown rapidly. Today, our network is powered by a robust fleet of over 300 trucks, serving businesses across the length and breadth of India.',
+'We plan every route with care and keep you informed from pickup to delivery. Thank you for your trust. We look forward to growing with you.'
   ],
 }
 

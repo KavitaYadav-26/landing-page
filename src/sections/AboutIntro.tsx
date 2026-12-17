@@ -51,12 +51,12 @@ export function AboutIntro() {
                                 <p className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none font-bold"><Counter to={22} suffix=" t" /></p>
                                 <p className="text-lg leading-snug font-medium">Heaviest load<br />we move</p>
                             </div>
-                            <div className="relative isolate flex min-h-[12.5rem] flex-col justify-between overflow-hidden rounded-3xl bg-linear-to-br from-brand-900 via-night to-night p-6 text-white">
-                                <img src={images.aboutTruck} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 -z-20 size-full object-cover" />
-                                <span aria-hidden="true" className="absolute -top-10 left-1/3 -z-10 size-40 rounded-full bg-brand/30 blur-3xl" />
+                            <div className="relative isolate flex min-h-[12.5rem] flex-col justify-between overflow-hidden rounded-3xl p-6 text-white">
+                                <img src={images.abt} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 -z-20 size-full object-cover" />
+                                <span aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-t from-night/90 via-night/50 to-night/30" />
                                 <span aria-hidden="true" className="absolute top-0 right-0 size-9 rounded-bl-3xl bg-surface" />
-                                <p className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none font-bold"><Counter to={5} /></p>
-                                <p className="text-lg leading-snug font-medium">Vehicle classes<br />on the road</p>
+                                <p className="font-display text-[clamp(2.6rem,5vw,4rem)] leading-none font-bold"><Counter to={5} suffix=" t" /></p>
+                                <p className="text-lg leading-snug font-medium">vehicle classes <br />on the road</p>
                             </div>
                         </div>
 

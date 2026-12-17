@@ -27,10 +27,10 @@ export const stats = [
 ]
 
 export const advantages: { title: string; description: string; icon: LucideIcon }[] = [
-  { title: 'On-time by design', description: 'Realistic delivery windows, and a real person to call if plans change.', icon: Clock3 },
-  { title: 'Tracked every trip', description: 'GPS-enabled vehicles and background-checked drivers on every route.', icon: LocateFixed },
-  { title: 'One point of contact', description: 'A trip manager shares updates by phone or WhatsApp until delivery.', icon: Headset },
-  { title: 'Clear pricing', description: 'The rate we quote is the rate you pay. No hidden charges.', icon: Gauge },
+  { title: "On-time Delivery", description: "Precise delivery windows with a dedicated contact available for real-time updates.", icon: Clock3 },
+  { title: "Full Trip Visibility", description: "GPS-tracked vehicles and background-checked drivers ensure safety and accountability.", icon: LocateFixed },
+  { title: "Single Point of Contact", description: "Your dedicated trip manager provides regular updates via phone or WhatsApp until delivery.", icon: Headset },
+  { title: "Transparent Pricing", description: "Clear, upfront rates with no hidden fees or surcharges.", icon: Gauge },
 ]
 
 // TEMP: Fleet page abhi isse use karta hai, baad mein badal denge

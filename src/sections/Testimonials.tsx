@@ -104,7 +104,7 @@ const reviews: Review[] = [
     role: 'Paper & Packaging',
     city: 'India',
     rating: 5,
-    photo: '/images/reviews/customer-1.jpg',
+    photo: '/images/reviews/releaf.jpeg',
     text: 'We appreciate the team’s professionalism and commitment to reliable service. Their smooth coordination, timely communication and attention to our transportation requirements have made the overall experience convenient and hassle-free.',
   },
 ]

@@ -6,7 +6,8 @@ import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { vehicles } from '@/data/content'
 import { vehicleImages } from '@/data/images'
-import { vehicleSlug } from '@/data/vehicleInfo'
+
+// import { vehicleSlug } from '@/data/vehicleInfo'
 
 type Vehicle = (typeof vehicles)[number]
 
@@ -29,8 +30,12 @@ function VehicleCard({ v, wide }: { v: Vehicle; wide: boolean }) {
   }
 
   return (
+    // <Link
+    //   to={`/fleet/${vehicleSlug(v.name)}`}
+    //   className="group block overflow-hidden rounded-2xl border border-line bg-surface shadow-sm transition duration-500 ease-brand hover:shadow-lg"
+    // >
     <Link
-      to={`/fleet/${vehicleSlug(v.name)}`}
+      to={`/book`}
       className="group block overflow-hidden rounded-2xl border border-line bg-surface shadow-sm transition duration-500 ease-brand hover:shadow-lg"
     >
       {/* Photo area: same shape for every card */}
@@ -68,7 +73,9 @@ function VehicleCard({ v, wide }: { v: Vehicle; wide: boolean }) {
         <span className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-brand-900/85 p-6 text-center text-white opacity-0 transition-opacity duration-500 ease-brand group-hover:opacity-100 group-focus-visible:opacity-100">
           <span className="font-display text-2xl font-bold">{v.name}</span>
           <span className="text-[0.95rem] text-white/80">{v.bestFor}</span>
-          <span className="mt-2 inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2 text-sm font-semibold">View details <ArrowRight size={16} aria-hidden="true" /></span>
+          {/* <span className="mt-2 inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2 text-sm font-semibold">View details <ArrowRight size={16} aria-hidden="true" /></span>
+        </span> */}
+          <span className="mt-2 inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2 text-sm font-semibold"> Reserve This Truck<ArrowRight size={16} aria-hidden="true" /></span>
         </span>
       </span>
 

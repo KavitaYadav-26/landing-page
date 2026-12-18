@@ -33,6 +33,7 @@ export interface BookingPayload {
   email: string
   pickup: string
   drop: string
+<<<<<<< HEAD
   pickupAddress: string
   pickupLat: number | null
   pickupLng: number | null
@@ -42,6 +43,10 @@ export interface BookingPayload {
   vehicle: string
   cargo: string
   cargoOther: string
+=======
+  vehicle: string
+  cargo: string
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   date: string
   weight: string
   notes: string

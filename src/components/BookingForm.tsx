@@ -4,6 +4,7 @@ import { Briefcase, Building2, CheckCircle2, Loader2, MessageCircle, Send } from
 import { Button } from '@/components/ui/Button'
 import { SelectField, TextAreaField, TextField } from '@/components/ui/Field'
 import { cargoTypes, vehicles } from '@/data/content'
+<<<<<<< HEAD
 import { BookingError, loadBookingOptions, submitBooking } from '@/services/booking'
 import { useAuth } from './context/AuthContext'
 import { LocationPicker } from './LocationPicker'
@@ -20,6 +21,14 @@ const defaultOptions: BookingOptions = {
   cargoTypes: cargoTypes.filter((c) => c !== OTHER_CARGO),
   vehicles: vehicles.map((v) => ({ value: v.name, label: `${v.name} (${v.capacity})` })),
 }
+=======
+import { submitBooking } from '@/services/booking'
+import { useAuth } from './context/AuthContext'
+import type { AuthUser, BookingPayload, BookingRole } from '@/types'
+import type { BookingResult } from '@/services/booking'
+
+type Errors = Partial<Record<keyof BookingPayload, string>>
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 
 const today = () => new Date().toISOString().slice(0, 10)
 const digits = (v: string) => v.replace(/\D/g, '')
@@ -31,8 +40,12 @@ const PAN = /^[A-Z]{5}\d{4}[A-Z]$/
 const emptyForm = (user: AuthUser | null, role: BookingRole): BookingPayload => ({
   role, companyName: '', name: user?.name ?? '', address: '', gst: '', pan: '', aadhaar: '',
   phone: user?.phone ?? '', email: user?.email ?? '',
+<<<<<<< HEAD
   pickup: '', drop: '', pickupAddress: '', pickupLat: null, pickupLng: null, dropAddress: '', dropLat: null, dropLng: null,
   vehicle: '', cargo: '', cargoOther: '', date: '', weight: '', notes: '',
+=======
+  pickup: '', drop: '', vehicle: '', cargo: '', date: '', weight: '', notes: '',
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 })
 
 function validate(v: BookingPayload): Errors {
@@ -51,10 +64,16 @@ function validate(v: BookingPayload): Errors {
   }
   if (!/^[6-9]\d{9}$/.test(phoneDigits(v.phone))) e.phone = 'Enter a valid 10-digit mobile number.'
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email.trim())) e.email = 'Enter a valid email address.'
+<<<<<<< HEAD
   if (!v.pickup.trim()) e.pickup = 'Search the pickup location, or enter its city.'
   if (!v.drop.trim()) e.drop = 'Search the delivery location, or enter its city.'
   if (!v.cargo) e.cargo = 'Select the type of cargo.'
   else if (v.cargo === OTHER_CARGO && !v.cargoOther.trim()) e.cargoOther = 'Write what the cargo is.'
+=======
+  if (!v.pickup.trim()) e.pickup = 'Enter the pickup location.'
+  if (!v.drop.trim()) e.drop = 'Enter the delivery location.'
+  if (!v.cargo) e.cargo = 'Select the type of cargo.'
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   if (!v.date) e.date = 'Choose a pickup date.'
   else if (v.date < today()) e.date = 'Pickup date cannot be in the past.'
   return e
@@ -131,6 +150,7 @@ export function BookingForm() {
   const [errors, setErrors] = useState<Errors>({})
   const [status, setStatus] = useState<'idle' | 'sending' | 'done'>('idle')
   const [result, setResult] = useState<BookingResult | null>(null)
+<<<<<<< HEAD
   const [sendError, setSendError] = useState('')
   const [website, setWebsite] = useState('')
   const [options, setOptions] = useState(defaultOptions)
@@ -155,6 +175,10 @@ export function BookingForm() {
     return () => { current = false }
   }, [])
 
+=======
+  const isBroker = values.role === 'broker'
+
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   // Fill in details for logged-in users (never overwrites what they typed).
   useEffect(() => {
     if (!user) return
@@ -165,6 +189,7 @@ export function BookingForm() {
     }))
   }, [user])
 
+<<<<<<< HEAD
   const setPickup = (place: PickedLocation) => {
     setValues((v) => ({ ...v, pickup: place.city, pickupAddress: place.address, pickupLat: place.lat, pickupLng: place.lng }))
     setErrors((er) => ({ ...er, pickup: undefined }))
@@ -175,6 +200,9 @@ export function BookingForm() {
   }
 
   const bind = (key: TextKey, transform?: (v: string) => string) => ({
+=======
+  const bind = (key: Exclude<keyof BookingPayload, 'role'>, transform?: (v: string) => string) => ({
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
     value: values[key],
     error: errors[key],
     onChange: (e: { target: { value: string } }) => {
@@ -195,6 +223,7 @@ export function BookingForm() {
       return
     }
     setStatus('sending')
+<<<<<<< HEAD
     setSendError('')
     const cargo = values.cargo === OTHER_CARGO ? values.cargoOther.trim() : values.cargo
     const payload: BookingPayload = isBroker ? { ...values, cargo, companyName: '', gst: '' } : { ...values, cargo, name: '' }
@@ -205,6 +234,11 @@ export function BookingForm() {
       setSendError(err instanceof BookingError ? err.message : 'We could not send your request. Please try again, or call us.')
       setStatus('idle')
     }
+=======
+    const payload: BookingPayload = isBroker ? { ...values, companyName: '', gst: '' } : { ...values, name: '' }
+    setResult(await submitBooking(payload))
+    setStatus('done')
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   }
 
   if (status === 'done' && result) {
@@ -256,6 +290,7 @@ export function BookingForm() {
         )}
 
         <Group title="Shipment details">
+<<<<<<< HEAD
           <div className="grid gap-6 sm:col-span-2 lg:grid-cols-2">
             <LocationPicker
               kind="pickup"
@@ -281,6 +316,17 @@ export function BookingForm() {
           <SelectField label="Vehicle" {...bind('vehicle')}>
             <option value="">Not sure yet</option>
             {options.vehicles.map((v) => <option key={v.value} value={v.value}>{v.label}</option>)}
+=======
+          <TextField label="Pickup location" placeholder="e.g. Lucknow" {...bind('pickup')} />
+          <TextField label="Delivery location" placeholder="e.g. Delhi" {...bind('drop')} />
+          <SelectField label="Cargo type" {...bind('cargo')}>
+            <option value="">Select cargo type</option>
+            {cargoTypes.map((c) => <option key={c} value={c}>{c}</option>)}
+          </SelectField>
+          <SelectField label="Vehicle" {...bind('vehicle')}>
+            <option value="">Not sure yet</option>
+            {vehicles.map((v) => <option key={v.name} value={v.name}>{v.name} ({v.capacity})</option>)}
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
           </SelectField>
           <TextField label="Pickup date" type="date" min={today()} {...bind('date')} />
           <TextField label="Approx. weight" placeholder="e.g. 4 tonnes" hint="Optional" {...bind('weight')} />
@@ -289,11 +335,15 @@ export function BookingForm() {
           </div>
         </Group>
 
+<<<<<<< HEAD
         {/* Hidden from people; bots fill it in, and the server then keeps nothing. */}
         <input type="text" name="website" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" value={website} onChange={(e) => setWebsite(e.target.value)} />
 
         <div className="grid gap-3">
           {sendError && <p className="text-sm text-red-600" role="alert">{sendError}</p>}
+=======
+        <div className="grid gap-3">
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
           <Button type="submit" size="lg" fullWidth disabled={status === 'sending'} icon={status === 'sending' ? <Loader2 size={18} className="animate-spin" /> : <Send size={18} />}>
             {status === 'sending' ? 'Sending request' : isBroker ? 'Request broker booking' : 'Request customer booking'}
           </Button>

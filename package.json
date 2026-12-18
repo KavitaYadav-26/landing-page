@@ -14,11 +14,17 @@
     "@tailwindcss/vite": "^4.3.3",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
+<<<<<<< HEAD
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@types/google.maps": "^3.66.9",
+=======
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
     "@types/node": "^26.6.5",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",

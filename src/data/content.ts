@@ -1,6 +1,10 @@
 import {
   BadgeCheck, Boxes, Clock3, Container, MapPinned, PackageCheck, Route, ShieldCheck,
+<<<<<<< HEAD
   Timer, Truck,  ClipboardList, Headset, LocateFixed,
+=======
+  Timer, Truck, Warehouse, ClipboardList, Headset, LocateFixed,
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 } from 'lucide-react'
 import type { Faq, Feature, NavItem, ProcessStep, Service, Vehicle } from '@/types'
 
@@ -10,12 +14,19 @@ import type { Faq, Feature, NavItem, ProcessStep, Service, Vehicle } from '@/typ
 export const company = {
   name: 'Shankh Logistics',
   tagline: 'Freight that arrives when you said it would.',
+<<<<<<< HEAD
   phone: '+916390902088',
   phone2: '+916390902089',
   phoneHref: 'tel:+916390902088',
   whatsapp: '916390902088', // country code + number, no "+" or spaces
   email: 'info@shankhlogistics.in',
   operationalEmail: 'operation@shankhlogistics.com',
+=======
+  phone: '+91 98765 xxxxx',
+  phoneHref: 'tel:+919876xxxxx',
+  whatsapp: '91xxxxxxx', // country code + number, no "+" or spaces
+  email: 'booking@shankhlogistics.in',
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   address: '1/8,Sector-1 Gomati Nagar Extension Lucknow -226022(UP).India',
   hours: 'Mon–Sat, 8:00 am – 8:00 pm',
   /** EDIT ME: paste real profile URLs; empty ones are hidden in the footer. */
@@ -24,12 +35,21 @@ export const company = {
 }
 
 export const navItems: NavItem[] = [
+<<<<<<< HEAD
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Services', href: '/services' },
   { label: 'Our Network', href: '/network' },
   { label: 'Fleet', href: '/fleet' },
   { label: 'Contact', href: '/contact' },
+=======
+  { label: 'Home', href: '#top' },
+  { label: 'About Us', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Our Network', href: '#network' },
+  { label: 'Fleet', href: '#fleet' },
+  { label: 'Contact', href: '#contact' },
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 ]
 
 export const services: Service[] = [
@@ -45,12 +65,21 @@ export const services: Service[] = [
     icon: Boxes,
     points: ['Scheduled weekly departures', 'Cost-shared transport'],
   },
+<<<<<<< HEAD
   // {
   //   title: 'Warehousing',
   //   description: 'Secure storage, inventory handling and dispatch from one team and one invoice.',
   //   icon: Warehouse,
   //   points: ['Racked, covered storage', 'Pick, pack and dispatch'],
   // },
+=======
+  {
+    title: 'Warehousing',
+    description: 'Secure storage, inventory handling and dispatch from one team and one invoice.',
+    icon: Warehouse,
+    points: ['Racked, covered storage', 'Pick, pack and dispatch'],
+  },
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   {
     title: 'Express delivery',
     description: 'Time-critical consignments moved on priority vehicles with live trip updates.',
@@ -74,7 +103,11 @@ export const services: Service[] = [
 export const vehicles: Vehicle[] = [
   { name: 'Mini truck', capacity: 'Up to 1 tonne', bestFor: 'City deliveries, small business loads' },
   { name: '14–17 ft truck', capacity: '3 to 5 tonnes', bestFor: 'Inter-city loads, FMCG, furniture' },
+<<<<<<< HEAD
   { name: '18–22 ft truck', capacity: '7 to 10 tonnes', bestFor: 'Bulk consignments, industrial goods' },
+=======
+  { name: '19–24 ft truck', capacity: '7 to 10 tonnes', bestFor: 'Bulk consignments, industrial goods' },
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   { name: '32 ft multi-axle', capacity: '15 to 18 tonnes', bestFor: 'Long-haul, high-volume freight' },
   { name: 'Flatbed / trailer', capacity: '20+ tonnes', bestFor: 'Machinery, steel, ODC cargo' },
 ]
@@ -125,6 +158,7 @@ export const faqs: Faq[] = [
     answer: 'Yes. Loading, unloading and basic packing support can be added to any booking on request.',
   },
 ]
+<<<<<<< HEAD
 
 const FOUNDED = '2022'
 
@@ -136,3 +170,5 @@ export const aboutText = [
   "As India's infrastructure sector continues to grow, we aim to grow with it by expanding our fleet and network and delivering dependable transportation solutions.",
   'At Shankh Logistics, we believe in moving forward together and growing as partners.',
 ]
+=======
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52

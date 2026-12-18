@@ -12,11 +12,14 @@ const [hx, hy] = project(hub.lon, hub.lat)
 const side: Record<string, 'l' | 'r'> = { Pune: 'r', Nagpur: 'r', Mumbai: 'l' }
 const all = corridors.flatMap((c) => c.cities.map((city) => ({ ...city, region: c.region })))
 
+<<<<<<< HEAD
 /** Map colours (brand lime). */
 const LIME = '#b4e85a'
 const LIME_SOFT = 'rgb(180 232 90 / 0.35)'
 const DOT_DARK = '#24380a'
 
+=======
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 /** Curved lane from the hub to a city; the bend always lifts away from the line so lanes fan out. */
 function lane(x: number, y: number) {
   const mx = (hx + x) / 2, my = (hy + y) / 2
@@ -25,7 +28,11 @@ function lane(x: number, y: number) {
   return `M${hx} ${hy} Q${mx - dy * k} ${my + dx * k} ${x} ${y}`
 }
 
+<<<<<<< HEAD
 export function LaneMap({ active, onPick }: { active: string; onPick: (n: string) => void }) {
+=======
+function LaneMap({ active, onPick }: { active: string; onPick: (n: string) => void }) {
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   const [ref, inView] = useInView<HTMLDivElement>(0.2)
   return (
     <div ref={ref} data-in={inView} className="group/map relative">
@@ -33,7 +40,11 @@ export function LaneMap({ active, onPick }: { active: string; onPick: (n: string
         <defs>
           <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgb(255 255 255 / 0.1)" /></pattern>
           <clipPath id="india"><path d={outline} /></clipPath>
+<<<<<<< HEAD
           <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="rgb(133 214 15 / 0.22)" /><stop offset="1" stopColor="rgb(255 255 255 / 0.03)" /></linearGradient>
+=======
+          <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="rgb(32 163 141 / 0.22)" /><stop offset="1" stopColor="rgb(255 255 255 / 0.03)" /></linearGradient>
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
         </defs>
         <path d={outline} fill="url(#land)" />
         <rect width={MAP_W} height={MAP_H} fill="url(#grid)" clipPath="url(#india)" />
@@ -44,10 +55,17 @@ export function LaneMap({ active, onPick }: { active: string; onPick: (n: string
           const on = c.name === active
           return (
             <g key={c.name} className="opacity-0 transition-opacity duration-700 ease-brand group-data-[in=true]/map:opacity-100" style={{ transitionDelay: `${200 + i * 90}ms` }}>
+<<<<<<< HEAD
               <path d={lane(x, y)} fill="none" stroke={on ? LIME : LIME_SOFT} strokeWidth={on ? 3 : 1.6} strokeDasharray="5 9" className="motion-safe:animate-[dash_1.4s_linear_infinite]" />
               <g className="cursor-pointer" tabIndex={0} role="button" aria-label={`Show lane to ${c.name}`} aria-pressed={on} onClick={() => onPick(c.name)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(c.name) } }}>
                 <circle cx={x} cy={y} r="18" fill="transparent" />
                 <circle cx={x} cy={y} r={on ? 8 : 5.5} fill={on ? LIME : DOT_DARK} stroke={LIME} strokeWidth="2" className="transition-all duration-300" />
+=======
+              <path d={lane(x, y)} fill="none" stroke={on ? '#7fd3c3' : 'rgb(127 211 195 / 0.35)'} strokeWidth={on ? 3 : 1.6} strokeDasharray="5 9" className="motion-safe:animate-[dash_1.4s_linear_infinite]" />
+              <g className="cursor-pointer" tabIndex={0} role="button" aria-label={`Show lane to ${c.name}`} aria-pressed={on} onClick={() => onPick(c.name)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(c.name) } }}>
+                <circle cx={x} cy={y} r="18" fill="transparent" />
+                <circle cx={x} cy={y} r={on ? 8 : 5.5} fill={on ? '#7fd3c3' : '#0b3d36'} stroke="#7fd3c3" strokeWidth="2" className="transition-all duration-300" />
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
                 <text x={x + (side[c.name] === 'r' ? 14 : -14)} y={y + 4} textAnchor={side[c.name] === 'r' ? 'start' : 'end'} fontSize="21" fontWeight={on ? 700 : 500} fill={on ? '#fff' : 'rgb(255 255 255 / 0.7)'} className="select-none">{c.name}</text>
               </g>
             </g>
@@ -55,8 +73,13 @@ export function LaneMap({ active, onPick }: { active: string; onPick: (n: string
         })}
 
         <g>
+<<<<<<< HEAD
           <circle cx={hx} cy={hy} r="16" fill={LIME} opacity="0.55" className="origin-center motion-safe:animate-[ping-ring_2.4s_ease-out_infinite] [transform-box:fill-box]" />
           <circle cx={hx} cy={hy} r="10" fill={LIME} stroke="#fff" strokeWidth="3" />
+=======
+          <circle cx={hx} cy={hy} r="16" fill="#7fd3c3" opacity="0.55" className="origin-center motion-safe:animate-[ping-ring_2.4s_ease-out_infinite] [transform-box:fill-box]" />
+          <circle cx={hx} cy={hy} r="10" fill="#7fd3c3" stroke="#fff" strokeWidth="3" />
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
           <text x={hx + 20} y={hy - 16} textAnchor="start" fontSize="23" fontWeight="700" fill="#fff">Lucknow hub</text>
         </g>
       </svg>
@@ -86,7 +109,11 @@ export function Network() {
                 <ul className="flex flex-wrap gap-2">
                   {c.cities.map((ct) => (
                     <li key={ct.name}>
+<<<<<<< HEAD
                       <button type="button" aria-pressed={ct.name === active} onClick={() => setActive(ct.name)} className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-[0.92rem] font-semibold text-white/80 transition duration-200 hover:border-brand-300 hover:text-white aria-pressed:border-transparent aria-pressed:bg-brand aria-pressed:text-[#0e1516] aria-pressed:shadow-[0_8px_22px_-8px_rgb(133_214_15/0.8)]">
+=======
+                      <button type="button" aria-pressed={ct.name === active} onClick={() => setActive(ct.name)} className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-[0.92rem] font-semibold text-white/80 transition duration-200 hover:border-brand-300 hover:text-white aria-pressed:border-transparent aria-pressed:bg-brand aria-pressed:text-white aria-pressed:shadow-[0_8px_22px_-8px_rgb(32_163_141/0.9)]">
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
                         {ct.name}
                       </button>
                     </li>
@@ -104,12 +131,20 @@ export function Network() {
             </div>
           </div>
 
+<<<<<<< HEAD
           <div className="mt-8"><Button href="/book" icon={<ArrowRight size={18} />}>
             Move Your Cargo Forward
           </Button></div>
+=======
+          <div className="mt-8"><Button href="#booking" icon={<ArrowRight size={18} />}>Check your route</Button></div>
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
         </Reveal>
         <LaneMap active={active} onPick={setActive} />
       </div>
     </Section>
   )
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52

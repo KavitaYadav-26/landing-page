@@ -1,5 +1,8 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react'
+<<<<<<< HEAD
 import { Link } from 'react-router-dom'
+=======
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
 
 type Variant = 'gold' | 'primary' | 'secondary' | 'outline' | 'onDark' | 'light'
 type Size = 'md' | 'lg'
@@ -21,9 +24,15 @@ const base =
   'group inline-flex items-center justify-center gap-2.5 whitespace-nowrap rounded-xl border-[1.5px] border-transparent font-display font-semibold tracking-[-0.005em] transition duration-200 ease-brand disabled:cursor-not-allowed disabled:opacity-60'
 
 const variants: Record<Variant, string> = {
+<<<<<<< HEAD
   gold: 'bg-linear-to-b from-[#a8ea3f] to-[#85d60f] text-[#0e1516] shadow-[0_10px_24px_-10px_rgb(133_214_15/0.7),inset_0_1px_0_rgb(255_255_255/0.4)] enabled:hover:-translate-y-px enabled:hover:brightness-105',
   primary: 'bg-linear-to-b from-[#a8ea3f] to-[#85d60f] text-[#0e1516] shadow-[0_10px_24px_-10px_rgb(133_214_15/0.7),inset_0_1px_0_rgb(255_255_255/0.4)] enabled:hover:-translate-y-px enabled:hover:shadow-[0_14px_28px_-10px_rgb(133_214_15/0.8),inset_0_1px_0_rgb(255_255_255/0.4)] enabled:hover:brightness-105',
   secondary: 'bg-night text-white enabled:hover:bg-brand enabled:hover:text-[#0e1516]',
+=======
+  gold: 'bg-linear-to-b from-[#2cbba4] to-[#17806e] text-white shadow-[0_10px_24px_-10px_rgb(32_163_141/0.8),inset_0_1px_0_rgb(255_255_255/0.28)] enabled:hover:-translate-y-px enabled:hover:brightness-110',
+  primary: 'bg-linear-to-b from-[#2cbba4] to-[#17806e] text-white shadow-[0_10px_24px_-10px_rgb(32_163_141/0.8),inset_0_1px_0_rgb(255_255_255/0.28)] enabled:hover:-translate-y-px enabled:hover:shadow-[0_14px_28px_-10px_rgb(32_163_141/0.9),inset_0_1px_0_rgb(255_255_255/0.28)]',
+  secondary: 'bg-night text-white enabled:hover:bg-brand-700',
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   outline: 'border-line bg-transparent text-ink enabled:hover:border-brand enabled:hover:text-brand-ink',
   onDark: 'border-white/30 bg-transparent text-white enabled:hover:border-white enabled:hover:bg-white/10',
   light: 'bg-white text-[#0e1516] enabled:hover:bg-brand-50',
@@ -50,12 +59,20 @@ export function Button(props: ButtonProps) {
   )
 
   if ('href' in rest && rest.href) {
+<<<<<<< HEAD
     const { href, ...anchorProps } = rest as AnchorHTMLAttributes<HTMLAnchorElement> & { href: string }
     // "/" se shuru hone wale path is site ke pages hain: router se jao, page reload nahi hoga
     if (href.startsWith('/')) {
       return <Link className={classes} to={href} {...anchorProps}>{content}</Link>
     }
     return <a className={classes} href={href} {...anchorProps}>{content}</a>
+=======
+    return (
+      <a className={classes} {...(rest as AnchorHTMLAttributes<HTMLAnchorElement>)}>
+        {content}
+      </a>
+    )
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   }
   return (
     <button className={classes} type="button" {...(rest as ButtonHTMLAttributes<HTMLButtonElement>)}>

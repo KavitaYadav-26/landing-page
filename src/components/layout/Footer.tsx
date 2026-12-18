@@ -23,7 +23,11 @@ export function Footer() {
           <div>
             <Logo variant="light" height={52} />
             <p className="mt-5 max-w-[34ch] text-[0.95rem]">
+<<<<<<< HEAD
               {company.tagline} Dependable road freight and distribution for businesses across India.
+=======
+              {company.tagline} Dependable road freight, warehousing and distribution for businesses across India.
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
             </p>
             <ul className="mt-6 flex gap-3" aria-label="Social links">
               {socials.map(({ label, href, icon: Icon }) => (

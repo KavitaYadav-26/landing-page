@@ -2,6 +2,7 @@ import type { BookingPayload } from '@/types'
 import { company } from '@/data/content'
 
 export interface BookingResult { reference: string; whatsappUrl: string }
+<<<<<<< HEAD
 export interface BookingOptions { cargoTypes: string[]; vehicles: { value: string; label: string }[] }
 
 const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '')
@@ -73,6 +74,21 @@ export async function submitBooking(payload: BookingPayload, website = ''): Prom
 
   const reference: string = body.data.reference
   // PAN, Aadhaar and GST are deliberately NOT put in the WhatsApp text: they belong in your backend, not in a chat link.
+=======
+
+/**
+ * Submits a booking request.
+ * TODO: replace the body with a real call, e.g.
+ *   await fetch('/api/bookings', { method: 'POST', body: JSON.stringify(payload) })
+ * The WhatsApp link below works today with no backend.
+ */
+export async function submitBooking(payload: BookingPayload): Promise<BookingResult> {
+  await new Promise((resolve) => setTimeout(resolve, 900))
+
+  const reference = `SL-${Date.now().toString().slice(-6)}`
+  // PAN, Aadhaar and GST are deliberately NOT put in the WhatsApp text: they belong in your backend, not in a chat link.
+  const isBroker = payload.role === 'broker'
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52
   const message = [
     `Hello Shankh Logistics, I would like to book a shipment (Ref ${reference}).`,
     `Booking type: ${isBroker ? 'Broker' : 'Customer'}`,
@@ -88,4 +104,8 @@ export async function submitBooking(payload: BookingPayload, website = ''): Prom
     reference,
     whatsappUrl: `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(message)}`,
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 5f5274350ed9c4b414bfe37514f182be51294b52

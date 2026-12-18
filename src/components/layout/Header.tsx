@@ -69,14 +69,14 @@ export function Header() {
               <div className="hidden nav:block"><UserMenu /></div>
             ) : (
               <div className="hidden items-center gap-2.5 nav:flex">
-                <button
+                {/* <button
                   type="button"
                   className="px-2.5 py-2 font-display text-[0.95rem] font-semibold whitespace-nowrap transition-colors hover:text-brand"
                   onClick={() => openAuth('login')}
                 >
                   Log in
-                </button>
-                <Button variant={solid ? 'outline' : 'onDark'} onClick={() => openAuth('register')}>Register</Button>
+                </button> */}
+                {/* <Button variant={solid ? 'outline' : 'onDark'} onClick={() => openAuth('register')}>Register</Button> */}
               </div>
             )}
 

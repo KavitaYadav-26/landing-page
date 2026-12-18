@@ -21,6 +21,9 @@ export function Director() {
     <Section id="director" tone="mist" labelledBy="director-title">
       <div className="grid items-center gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-[0.8fr_1.2fr]">
         <Reveal variant="left">
+           <p className="inline-flex w-fit items-center gap-2 mb-5 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
+            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> Our director
+          </p>
           {director.photo ? (
             <img src={director.photo} alt={director.name} loading="lazy" decoding="async" className="aspect-[4/5] w-full rounded-3xl object-cover object-top shadow-lg" />
           ) : (
@@ -28,9 +31,7 @@ export function Director() {
           )}
         </Reveal>
         <Reveal variant="right">
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-brand px-4 py-1.5 text-sm font-semibold text-brand-ink">
-            <Asterisk size={16} strokeWidth={3} className="text-brand" aria-hidden="true" /> Our director
-          </p>
+         
           <h2 id="director-title" className="mt-5">Meet the person behind Shankh</h2>
           <Quote size={40} className="mt-8 text-brand" aria-hidden="true" />
           <div className="mt-3 grid max-w-[56ch] gap-4 text-lg leading-relaxed text-ink">

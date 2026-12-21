@@ -55,7 +55,7 @@ export function ContactForm() {
     <form className="grid gap-[1.1rem]" onSubmit={onSubmit} noValidate>
       <div className="grid gap-[1.1rem] sm:grid-cols-2">
         <TextField label="Full name" autoComplete="name" placeholder="Your name" {...bind('name')} />
-        <TextField label="Mobile number" type="tel" inputMode="tel" autoComplete="tel" placeholder="98765 43210" {...bind('phone')} />
+        <TextField label="Mobile number" type="tel" inputMode="tel" autoComplete="tel" placeholder="xxxxxxxxxx" {...bind('phone')} />
       </div>
       <div className="grid gap-[1.1rem] sm:grid-cols-2">
         <TextField label="Email" type="email" autoComplete="email" placeholder="you@company.com" hint="Optional" {...bind('email')} />

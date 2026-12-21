@@ -14,7 +14,7 @@ export const company = {
   phone2: '+916390902089',
   phoneHref: 'tel:+916390902088',
   whatsapp: '916390902088', // country code + number, no "+" or spaces
-  email: 'info@shankhlogistics.in',
+  email: 'info@shankhlogistics.com',
   operationalEmail: 'operation@shankhlogistics.com',
   address: '1/8,Sector-1 Gomati Nagar Extension Lucknow -226022(UP).India',
   hours: 'Mon–Sat, 8:00 am – 8:00 pm',

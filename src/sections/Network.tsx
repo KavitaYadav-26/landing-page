@@ -57,7 +57,7 @@ export function LaneMap({ active, onPick }: { active: string; onPick: (n: string
         <g>
           <circle cx={hx} cy={hy} r="16" fill={LIME} opacity="0.55" className="origin-center motion-safe:animate-[ping-ring_2.4s_ease-out_infinite] [transform-box:fill-box]" />
           <circle cx={hx} cy={hy} r="10" fill={LIME} stroke="#fff" strokeWidth="3" />
-          <text x={hx + 20} y={hy - 16} textAnchor="start" fontSize="23" fontWeight="700" fill="#fff">Lucknow hub</text>
+          <text x={hx + 20} y={hy - 16} textAnchor="start" fontSize="23" fontWeight="700" fill="#fff">Delhi NCR hub</text>
         </g>
       </svg>
       <p className="mt-1 text-center text-xs text-white/45">Simplified map, not to scale. Tap a city to see its lane.</p>
@@ -75,7 +75,7 @@ export function Network() {
       <div aria-hidden="true" className="pointer-events-none absolute -top-40 right-[-10%] -z-10 size-[42rem] rounded-full bg-brand/15 blur-[120px]" />
       <div className="grid items-center gap-[clamp(2rem,6vw,5rem)] lg:grid-cols-[1fr_1.1fr]">
         <Reveal>
-          <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-sm font-semibold text-brand-300"><Radar size={16} aria-hidden="true" /> Hub in Lucknow, lanes across India</p>
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-sm font-semibold text-brand-300"><Radar size={16} aria-hidden="true" /> Hub in Delhi NCR, lanes across India</p>
           <h2 id="network-title" className="mt-5">Our Network</h2>
           <p className="mt-5 max-w-[46ch] text-lg text-white/75">{coverage} Pick a city to see the lane.</p>
 
@@ -99,7 +99,7 @@ export function Network() {
           <div key={active} className="mt-8 flex animate-swap items-center gap-5 rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur" aria-live="polite">
             <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-brand/20 text-brand-300"><Route size={22} aria-hidden="true" /></span>
             <div className="min-w-0">
-              <p className="font-display text-lg font-semibold text-white">Lucknow to {city.name}</p>
+              <p className="font-display text-lg font-semibold text-white">Delhi  to {city.name}</p>
               <p className="text-[0.92rem] text-white/65">About {km} km in a straight line, {city.region}. Road distance and transit time are confirmed on your quote.</p>
             </div>
           </div>

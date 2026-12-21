@@ -4,7 +4,7 @@ const unsplash = (id: string, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=75&w=${w}`
 
 export const images = {
-    hero: '/images/hero image.png',
+    hero: '/images/hero7.png',
   fleet: '/images/mini.png',
   whyShankh: '/images/why.png',
   WhyUs: '/images/test/why2.png',
@@ -26,21 +26,21 @@ export const heroSlides = [
 
 /** Photos live in public/images/vehicles/. To swap one, replace the file (same name). */
 export const vehicleImages: Record<string, string> = {
-  'Mini truck': '/images/fleet3.png',
-  '14–17 ft truck': '/images/h4.png',
-  '18–22 ft truck': '/images/18ft.png',
-  '32 ft multi-axle': '/images/fleet2.png',
-  'Flatbed / trailer': '/images/m.png',
+  'Mini truck': '/images/fleet-capability 1.png',
+  '14–17 ft truck': '/images/fleet-capability 3.webp',
+  '18–22 ft truck': '/images/fleet-capability 4.png',
+  '32 ft multi-axle': '/images/fleet-capability 2.png',
+  'Flatbed / trailer': '/images/fleet-capability 5.png',
 }
 
 
 /** Photos live in public/images/services/. Key = service title in data/content.ts. */
 export const serviceImages: Record<string, string> = {
-  'Full truck load': '/images/services/why.png',
+  'Full truck load': '/images/services/services1.png',
   'Part load': '/images/services/m.png',
-  'Express delivery': '/images/services/part-load.png',
+  'Express delivery': '/images/services/services2.png',
   'Heavy & ODC cargo': '/images/services/last-mile.png',
-  'Last-mile delivery': '/images/services/18ft.png',
+  'Last-mile delivery': '/images/services/services3.png',
 }
 
 /**

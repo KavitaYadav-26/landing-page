@@ -239,7 +239,7 @@ export function BookingForm() {
             <TextField label="Broker name" autoComplete="name" placeholder="Full name" {...bind('name')} />
             <TextField label="Broker Aadhaar number" inputMode="numeric" autoComplete="off" placeholder="0000 0000 0000" {...bind('aadhaar', aadhaarFmt)} />
             <div className="sm:col-span-2"><TextField label="Address" autoComplete="street-address" placeholder="Office address with city and PIN code" {...bind('address')} /></div>
-            <TextField label="Contact number" type="tel" inputMode="tel" autoComplete="tel" placeholder="98765 43210" {...bind('phone')} />
+            <TextField label="Contact number" type="tel" inputMode="tel" autoComplete="tel" placeholder="0000000000" {...bind('phone')} />
             <TextField label="PAN number" placeholder="ABCDE1234F" maxLength={10} autoCapitalize="characters" spellCheck={false} {...bind('pan', upper)} />
             <div className="sm:col-span-2"><TextField label="Email ID" type="email" autoComplete="email" placeholder="you@company.in" {...bind('email')} /></div>
           </Group>
@@ -250,7 +250,7 @@ export function BookingForm() {
             <TextField label="Company GST number" placeholder="22AAAAA0000A1Z5" maxLength={15} autoCapitalize="characters" spellCheck={false} {...bind('gst', upper)} />
             <TextField label="Company PAN number" placeholder="ABCDE1234F" maxLength={10} autoCapitalize="characters" spellCheck={false} {...bind('pan', upper)} />
             <TextField label="Director Aadhaar number" inputMode="numeric" autoComplete="off" placeholder="0000 0000 0000" {...bind('aadhaar', aadhaarFmt)} />
-            <TextField label="Contact number" type="tel" inputMode="tel" autoComplete="tel" placeholder="98765 43210" {...bind('phone')} />
+            <TextField label="Contact number" type="tel" inputMode="tel" autoComplete="tel" placeholder="00000000" {...bind('phone')} />
             <div className="sm:col-span-2"><TextField label="Email ID" type="email" autoComplete="email" placeholder="accounts@company.in" {...bind('email')} /></div>
           </Group>
         )}

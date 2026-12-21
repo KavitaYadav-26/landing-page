@@ -11,8 +11,8 @@ export function NetworkPage() {
     <>
       <PageHero
         crumb="Our network"
-        title="Lanes from Lucknow across India"
-        description="A Lucknow hub with daily and weekly lanes to cities across North, Central and West India."
+        title="Lanes from Delhi NCR across India"
+        description="A Delhi NCR hub with daily and weekly lanes to cities across North, Central and West India."
         image={images.hero}
       />
       <Network />

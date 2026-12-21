@@ -7,7 +7,7 @@ export const locations = [
 ]
 
 /** Coverage as stated by the company (see FAQ in content.ts). */
-export const coverage = 'Daily and weekly services from Uttar Pradesh to major cities across North, Central and West India.'
+export const coverage = 'Daily and weekly services from Delhi NCR to major cities across North, Central and West India.'
 
 /** Simplified, illustrative outline of India as [longitude, latitude]. */
 export const indiaOutline: [number, number][] = [
@@ -34,7 +34,7 @@ export const project = (lon: number, lat: number): [number, number] => [(lon - 6
 export const hub = locations[0]
 export const corridors = [
   { region: 'North India', cities: [
-    { name: 'Delhi NCR', lon: 77.2, lat: 28.6 }, { name: 'Chandigarh', lon: 76.78, lat: 30.73 }, { name: 'Jaipur', lon: 75.8, lat: 26.9 },
+    { name: 'Lucknow', lon: 77.2, lat: 28.6 }, { name: 'Chandigarh', lon: 76.78, lat: 30.73 }, { name: 'Jaipur', lon: 75.8, lat: 26.9 },
   ] },
   { region: 'Central India', cities: [
     { name: 'Bhopal', lon: 77.4, lat: 23.26 }, { name: 'Indore', lon: 75.86, lat: 22.72 }, { name: 'Nagpur', lon: 79.09, lat: 21.15 },

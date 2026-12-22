@@ -16,10 +16,14 @@ export const company = {
   whatsapp: '916390902088', // country code + number, no "+" or spaces
   email: 'info@shankhlogistics.com',
   operationalEmail: 'operation@shankhlogistics.com',
-  address: '1/8,Sector-1 Gomati Nagar Extension Lucknow -226022(UP).India',
+  address: '1/8, Vardan Khand, Sector 1, Gomti Nagar, Lucknow, Uttar Pradesh 226010',
   hours: 'Mon–Sat, 8:00 am – 8:00 pm',
   /** EDIT ME: paste real profile URLs; empty ones are hidden in the footer. */
-  social: { linkedin: '', facebook: '', instagram: '' },
+ social: {
+  linkedin: '',
+  facebook: '',
+  instagram: 'https://www.instagram.com/shankh_logistics_official/',
+},
   year: new Date().getFullYear(),
 }
 

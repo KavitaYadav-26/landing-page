@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { Menu, X, Phone, Mail, Clock3, MessageCircle, LogOut } from 'lucide-react'
+import { Menu, X, Phone, Mail, Clock3, MessageCircle } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
 import { ThemeToggle } from '@/components/ui/ThemeToggle'
@@ -12,7 +12,7 @@ import { useAuth } from '../context/AuthContext'
 import { useScrolled } from '@/hooks/useScrolled'
 import { useLockBodyScroll } from '@/hooks/useLockBodyScroll'
 import { useEscapeKey } from '@/hooks/useEscapeKey'
-import type { AuthView } from '@/types'
+// import type { AuthView } from '@/types'
 
 const navLink =
   'relative whitespace-nowrap py-1.5 text-[0.95rem] font-semibold opacity-90 transition-opacity hover:opacity-100 aria-[current=page]:opacity-100 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-300 after:ease-brand hover:after:scale-x-100 aria-[current=page]:after:scale-x-100'
@@ -20,7 +20,8 @@ const navLink =
 export function Header() {
   const scrolled = useScrolled(12)
   const [open, setOpen] = useState(false)
-  const { user, openAuth, signOut } = useAuth()
+  const { user } = useAuth()
+  // const { user, openAuth, signOut } = useAuth()
   const solid = scrolled || open
   const { theme } = useTheme()
   const logoVariant = solid && theme === 'light' ? 'dark' : 'light'
@@ -29,7 +30,7 @@ export function Header() {
   useLockBodyScroll(open)
   useEscapeKey(open, close)
 
-  const openFromMenu = (view: AuthView) => { close(); openAuth(view) }
+  // const openFromMenu = (view: AuthView) => { close(); openAuth(view) }
 
   return (
     <header data-solid={solid} data-scrolled={scrolled} className="group/header fixed inset-x-0 top-0 z-100 text-white">
@@ -110,7 +111,7 @@ export function Header() {
           </ul>
         </nav>
 
-        {user ? (
+        {/* {user ? (
           <div className="flex items-center justify-between gap-4 rounded-md bg-mist px-4 py-3.5 text-[0.95rem]">
             <span>Signed in as <strong>{user.name}</strong></span>
             <button type="button" className="inline-flex items-center gap-1.5 py-1.5 font-bold text-brand-ink" onClick={() => { close(); signOut() }}>
@@ -122,7 +123,7 @@ export function Header() {
             <Button variant="outline" size="lg" onClick={() => openFromMenu('login')}>Log in</Button>
             <Button variant="outline" size="lg" onClick={() => openFromMenu('register')}>Register</Button>
           </div>
-        )}
+        )} */}
 
         <Button variant="gold" href="/book" size="lg" fullWidth onClick={close}>Book Shipment</Button>
         <a className="inline-flex items-center justify-center gap-2 font-semibold text-brand-ink" href={company.phoneHref}>

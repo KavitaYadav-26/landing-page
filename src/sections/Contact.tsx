@@ -1,4 +1,4 @@
-import { ArrowUpRight, Clock3, Mail, MapPin,  Phone } from 'lucide-react'
+import { ArrowUpRight, Clock3, Mail, MapPin, Phone } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ContactForm } from '@/components/ContactForm'
@@ -14,11 +14,12 @@ function useOpenNow() {
   return day !== 'Sun' && hour >= 8 && hour < 20
 }
 
-const mapsQuery = encodeURIComponent(company.address)
+// const mapsQuery = encodeURIComponent(company.address)
+const mapsQuery = '26.84112907669017,81.00076847543717'
 
 interface Channel { icon: LucideIcon; label: string; value: string; href: string; external?: boolean }
 const channels: Channel[] = [
- { icon: Phone, label: 'Call us', value: `${company.phone}\n${company.phone2}`, href: company.phoneHref },
+  { icon: Phone, label: 'Call us', value: `${company.phone}\n${company.phone2}`, href: company.phoneHref },
   { icon: Mail, label: 'Operation mail', value: company.operationalEmail, href: `mailto:${company.operationalEmail}` },
   { icon: Mail, label: 'Official Email', value: company.email, href: `mailto:${company.email}` },
   { icon: MapPin, label: 'Visit our office', value: company.address, href: `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`, external: true },
@@ -75,25 +76,36 @@ export function Contact() {
           </div>
 
           <div className="relative isolate min-h-[24rem] overflow-hidden rounded-3xl border border-line bg-surface shadow-md">
+
             <iframe
               title="Shankh Logistics office location on Google Maps"
-              src={`https://www.google.com/maps?q=${mapsQuery}&output=embed`}
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.9630011001273!2d81.00076847543717!3d26.84112907669017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be30c5ffcfa33%3A0xcfa1e79bc7b34848!2sShankh%20Tower!5e0!3m2!1sen!2sin!4v1797912390885!5m2!1sen!2sin"
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen
               className="absolute inset-0 size-full border-0"
             />
+
             <div className="absolute inset-x-4 bottom-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-surface/95 p-4 shadow-lg backdrop-blur">
               <p className="flex min-w-0 items-start gap-2.5 text-[0.92rem] text-ink">
                 <MapPin size={18} className="mt-0.5 shrink-0 text-brand" aria-hidden="true" />
                 <span className="[overflow-wrap:anywhere]">{company.address}</span>
               </p>
-              <a href={`https://www.google.com/maps/dir/?api=1&destination=${mapsQuery}`} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gold px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-night">
+              {/* <a href={`https://www.google.com/maps/dir/?api=1&destination=${mapsQuery}`} target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gold px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-night">
                 Get directions <ArrowUpRight size={15} aria-hidden="true" />
+              </a> */}
+              <a
+                href={`https://www.google.com/maps/dir/?api=1&destination=${mapsQuery}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gold px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-night"
+              >
+                Get directions
+                <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </div>
           </div>
-        </Reveal>   
+        </Reveal>
       </Container>
     </section>
   )
